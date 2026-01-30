@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  student-dashboard:
+    build: .
+    image: student-dashboard:latest
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./app:/app/app
+      - ./data:/app/data
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped

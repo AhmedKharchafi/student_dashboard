@@ -1,7 +1,35 @@
 ## Run locally
 
+Install dependencies and run the app locally:
+
+```bash
 pip install -r requirements.txt
 streamlit run app/main.py
+```
+
+## Run with Docker Compose
+
+Build and start the application using Docker Compose (recommended):
+
+```bash
+docker compose up --build -d
+```
+
+Follow logs:
+
+```bash
+docker compose logs -f
+```
+
+Stop and remove containers:
+
+```bash
+docker compose down
+```
+
+The app is then available at http://localhost:8501.
+
+If your environment uses the older Compose CLI, use `docker-compose` instead of `docker compose`.
 
 ## KPI explanation (2–3 sentences)
 
